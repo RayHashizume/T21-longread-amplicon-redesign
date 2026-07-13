@@ -1,4 +1,5 @@
 # T21-longread-amplicon-redesign
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21341395.svg)](https://doi.org/10.5281/zenodo.21341395)
 
 T2T-guided redesign of allele-discriminating amplicons on chromosome 21 for **long-read amplicon
 sequencing** in trisomy 21, with verification that each amplicon resolves all three chromosome 21
