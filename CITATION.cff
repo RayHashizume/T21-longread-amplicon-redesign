@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: T21-longread-amplicon-redesign
+message: >-
+  If you use this software, please cite it using the metadata from this file.
+type: software
+authors:
+  - family-names: Hashizume
+    given-names: Ryotaro
+    affiliation: >-
+      Department of Pathology and Matrix Biology, Mie University Graduate
+      School of Medicine
+repository-code: 'https://github.com/RayHashizume/T21-longread-amplicon-redesign'
+abstract: >-
+  T2T-guided redesign of allele-discriminating amplicons on chromosome 21 for
+  long-read amplicon sequencing in trisomy 21, with verification that each
+  amplicon resolves all three chromosome 21 copies (P, M1, M2). Haplotypes are
+  reconstructed from Oxford Nanopore reads spanning clusters of heterozygous
+  sites in cis, without external phasing information. Includes primer redesign
+  against T2T-CHM13v2.0, whole-genome specificity validation, haplotype-recovery
+  verification in both whole-genome and amplicon datasets under identical
+  thresholds, and plotting.
+keywords:
+  - trisomy 21
+  - Down syndrome
+  - chromosome 21
+  - allele-specific analysis
+  - haplotype phasing
+  - Oxford Nanopore
+  - long-read sequencing
+  - T2T-CHM13
+  - amplicon sequencing
+  - primer design
+license: MIT
