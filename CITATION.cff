@@ -10,6 +10,7 @@ authors:
       Department of Pathology and Matrix Biology, Mie University Graduate
       School of Medicine
 repository-code: 'https://github.com/RayHashizume/T21-longread-amplicon-redesign'
+doi: 10.5281/zenodo.21341395
 abstract: >-
   T2T-guided redesign of allele-discriminating amplicons on chromosome 21 for
   long-read amplicon sequencing in trisomy 21, with verification that each
